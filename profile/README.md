@@ -18,7 +18,7 @@ public NostrMash and Primal Cache endpoints or queries configured relays directl
 
 - [Self-hosting options and platform qualification status](https://smartflow.social/self-host/)
 - [Docker Compose installation guide](https://github.com/smartflowsocial/smartflowsocial/blob/main/docs/getting-started/installation.md)
-- [Umbrel Community App Store](https://github.com/smartflowsocial/smartflowsocial-umbrel)
-- [StartOS signed testing downloads](https://github.com/smartflowsocial/smartflowsocial-startos/releases) and [sideloading instructions](https://github.com/smartflowsocial/smartflowsocial-startos#install-the-testing-prerelease). Full runtime qualification is pending.
+- [Umbrel Community App Store](https://github.com/smartflowsocial/smartflowsocial-umbrel) and [official Umbrel submission](https://github.com/getumbrel/umbrel-apps/pull/6958)
+- [Stable StartOS downloads](https://github.com/smartflowsocial/smartflowsocial-startos/releases/latest) and [sideloading instructions](https://github.com/smartflowsocial/smartflowsocial-startos#install-from-github-releases)
 - [Latest stable release](https://github.com/smartflowsocial/smartflowsocial/releases/latest)
 - [Report a vulnerability privately](https://github.com/smartflowsocial/smartflowsocial/blob/main/SECURITY.md)
