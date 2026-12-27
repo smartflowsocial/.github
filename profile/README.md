@@ -2,7 +2,9 @@
 
 An open-source Nostr publishing platform with optional managed hosting. Sign posts with your own
 Nostr signer, then publish now or schedule them for later. The same application source runs on
-[managed hosting](https://app.smartflow.social) and on infrastructure you operate.
+[managed hosting](https://app.smartflow.social) and [on infrastructure you operate](https://smartflow.social/self-host/).
+The core application is dedicated to the public domain under the
+[Unlicense](https://github.com/smartflowsocial/smartflowsocial/blob/main/LICENSE).
 
 | Project | Role |
 | --- | --- |
@@ -11,9 +13,10 @@ Nostr signer, then publish now or schedule them for later. The same application 
 | [Blastr](https://github.com/smartflowsocial/smartflowsocial-blastr) | Optional relay service that fans out signed events for entitled accounts. |
 
 The core app handles Nostr publishing and read processing internally and uses PostgreSQL and Redis.
-The self-hosted scheduler runs without Blossom, Blastr, or NostrMash. Configured read paths can
-still query external relays and indexers.
+Blossom and Blastr are optional deployments. For supported read paths, the application uses
+public NostrMash and Primal Cache endpoints or queries configured relays directly.
 
-- [Install the stable release](https://github.com/smartflowsocial/smartflowsocial/blob/main/docs/getting-started/installation.md)
+- [Self-host with Docker Compose or an AI agent](https://smartflow.social/self-host/)
+- [Production installation guide](https://github.com/smartflowsocial/smartflowsocial/blob/main/docs/getting-started/installation.md)
 - [Latest stable release](https://github.com/smartflowsocial/smartflowsocial/releases/latest)
 - [Report a vulnerability privately](https://github.com/smartflowsocial/smartflowsocial/blob/main/SECURITY.md)
