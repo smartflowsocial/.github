@@ -17,6 +17,8 @@ Blossom and Blastr are optional deployments. For supported read paths, the appli
 public NostrMash and Primal Cache endpoints or queries configured relays directly.
 
 - [Self-hosting options and platform qualification status](https://smartflow.social/self-host/)
-- [Production installation guide](https://github.com/smartflowsocial/smartflowsocial/blob/main/docs/getting-started/installation.md)
+- [Docker Compose installation guide](https://github.com/smartflowsocial/smartflowsocial/blob/main/docs/getting-started/installation.md)
+- [Umbrel Community App Store](https://github.com/smartflowsocial/smartflowsocial-umbrel)
+- [StartOS signed testing downloads](https://github.com/smartflowsocial/smartflowsocial-startos/releases) and [sideloading instructions](https://github.com/smartflowsocial/smartflowsocial-startos#install-the-testing-prerelease). Full runtime qualification is pending.
 - [Latest stable release](https://github.com/smartflowsocial/smartflowsocial/releases/latest)
 - [Report a vulnerability privately](https://github.com/smartflowsocial/smartflowsocial/blob/main/SECURITY.md)
