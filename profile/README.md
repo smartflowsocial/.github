@@ -14,6 +14,6 @@ The core app handles Nostr publishing and read processing internally and uses Po
 The self-hosted scheduler runs without Blossom, Blastr, or NostrMash. Configured read paths can
 still query external relays and indexers.
 
-- [Install a published release](https://github.com/smartflowsocial/smartflowsocial/blob/main/docs/getting-started/installation.md)
-- [View releases](https://github.com/smartflowsocial/smartflowsocial/releases)
+- [Install the stable release](https://github.com/smartflowsocial/smartflowsocial/blob/main/docs/getting-started/installation.md)
+- [Latest stable release](https://github.com/smartflowsocial/smartflowsocial/releases/latest)
 - [Report a vulnerability privately](https://github.com/smartflowsocial/smartflowsocial/blob/main/SECURITY.md)
