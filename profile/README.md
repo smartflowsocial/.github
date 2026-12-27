@@ -16,7 +16,7 @@ The core app handles Nostr publishing and read processing internally and uses Po
 Blossom and Blastr are optional deployments. For supported read paths, the application uses
 public NostrMash and Primal Cache endpoints or queries configured relays directly.
 
-- [Self-host with Docker Compose or an AI agent](https://smartflow.social/self-host/)
+- [Self-hosting options and platform qualification status](https://smartflow.social/self-host/)
 - [Production installation guide](https://github.com/smartflowsocial/smartflowsocial/blob/main/docs/getting-started/installation.md)
 - [Latest stable release](https://github.com/smartflowsocial/smartflowsocial/releases/latest)
 - [Report a vulnerability privately](https://github.com/smartflowsocial/smartflowsocial/blob/main/SECURITY.md)
