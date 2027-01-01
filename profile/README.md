@@ -1,14 +1,16 @@
 # SmartFlowSocial
 
-An open-source Nostr publishing platform with optional managed hosting. Sign posts with your own
-Nostr signer, then publish now or schedule them for later. The same application source runs on
-[managed hosting](https://app.smartflow.social) and [on infrastructure you operate](https://smartflow.social/self-host/).
+SmartFlowSocial is an open-source Nostr publishing toolkit for scheduling, analytics, and
+Lightning-powered giveaways and contests. Sign scheduled posts in advance with your own Nostr
+signer. Your key stays in the signer. The same application codebase runs on the
+[hosted service](https://app.smartflow.social) and on installations you operate with
+[Docker Compose, Umbrel or StartOS](https://smartflow.social/self-host/).
 The core application is dedicated to the public domain under the
 [Unlicense](https://github.com/smartflowsocial/smartflowsocial/blob/main/LICENSE).
 
 | Project | Role |
 | --- | --- |
-| [SmartFlowSocial](https://github.com/smartflowsocial/smartflowsocial) | Core publishing, scheduling, and analytics application. |
+| [SmartFlowSocial](https://github.com/smartflowsocial/smartflowsocial) | Core publishing, scheduling, analytics and Lightning campaigns. |
 | [Blossom](https://github.com/smartflowsocial/smartflowsocial-blossom) | Optional media gateway for authenticated uploads and object storage. |
 | [Blastr](https://github.com/smartflowsocial/smartflowsocial-blastr) | Optional relay service that fans out signed events for entitled accounts. |
 
